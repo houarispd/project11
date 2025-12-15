@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #020617;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* ===== Title ===== */
+.title {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  color: #e5e7eb;
+}
+
+/* ===== Center Message ===== */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  position: relative;
+}
+
+.message {
+  font-size: 3rem;
+  color: #38bdf8;
+  animation: float 2s ease-in-out infinite;
+}
+
+/* ===== Floating text ===== */
+@keyframes float {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* ===== Wave Signal ===== */
+.wave {
+  position: absolute;
+  bottom: 20%;
+  left: -100%;
+  width: 200%;
+  height: 100px; /* ارتفاع الإشارة */
+  background: transparent;
+  border-bottom: 2px solid #38bdf8;
+  box-shadow: 0 0 10px #38bdf8;
+  animation: waveSignal 2s linear infinite;
+}
+
+/* ===== Wave Animation ===== */
+@keyframes waveSignal {
+  0% {
+    transform: translateX(0) scaleY(1);
+  }
+  25% {
+    transform: translateX(25%) scaleY(2);
+  }
+  50% {
+    transform: translateX(50%) scaleY(1);
+  }
+  75% {
+    transform: translateX(75%) scaleY(3);
+  }
+  100% {
+    transform: translateX(100%) scaleY(1);
+  }
+}
+
